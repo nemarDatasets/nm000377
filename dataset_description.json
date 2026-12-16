@@ -13,7 +13,7 @@
     "Edward Chang",
     "Andrew Huberman"
   ],
-  "Acknowledgements": "Data release: Dryad doi:10.5061/dryad.wdbrv15mq, mirrored as Zenodo record 4283021. BIDS conversion of the iEEG part: ieeg-nemar-20261005 campaign (batch-2 Zenodo lane); no signal processing applied. From the paper's Acknowledgments: \"We thank Troy Allen Norcross and Game Hearts Co. for their help in programming the VR stimuli; Adam Osfield Snell, Vrtul team, and Dogz101 RWC for helping shoot and produce 360 movies; Dr. Mahendra Bhati for his help in qualifying anxious subjects for our study; Dr. Mauricio Hoyos and the Semarnat Authority (Secretaría del Medio Ambiente y Recursos Naturales) for permission to film the 360 movies of great white sharks at the Guadalupe Is. Field Station; Michael Muller and team for VR movie filming of sharks; members of the Chang Lab for helping with logistics to record from epilepsy patients; Gary Holl for ongoing infrastructure operations of the Huberman VR Laboratory; and Heekyung Jung, and Supraja Varadarajan for comments on the manuscript.\"",
+  "Acknowledgements": "Data release: Dryad doi:10.5061/dryad.wdbrv15mq, mirrored as Zenodo record 4283021. BIDS conversion of the iEEG part: ieeg-nemar-20261005 campaign (batch-2 Zenodo lane); no signal processing applied. From the paper's Acknowledgments: \"We thank Troy Allen Norcross and Game Hearts Co. for their help in programming the VR stimuli; Adam Osfield Snell, Vrtul team, and Dogz101 RWC for helping shoot and produce 360 movies; Dr. Mahendra Bhati for his help in qualifying anxious subjects for our study; Dr. Mauricio Hoyos and the Semarnat Authority (Secretar\u00eda del Medio Ambiente y Recursos Naturales) for permission to film the 360 movies of great white sharks at the Guadalupe Is. Field Station; Michael Muller and team for VR movie filming of sharks; members of the Chang Lab for helping with logistics to record from epilepsy patients; Gary Holl for ongoing infrastructure operations of the Huberman VR Laboratory; and Heekyung Jung, and Supraja Varadarajan for comments on the manuscript.\"",
   "HowToAcknowledge": "Please cite Yilmaz Balban M, Cafaro E, Saue-Fletcher L, Washington MJ, Bijanzadeh M, Lee AM, Chang EF, Huberman AD (2021) Human Responses to Visually Evoked Threat. Curr Biol 31(3):601-612.e3. doi:10.1016/j.cub.2020.11.035, and the data record doi:10.5061/dryad.wdbrv15mq.",
   "Funding": [
     "Discovery Innovation Award from Stanford School of Medicine (A.D.H.)",
@@ -50,7 +50,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5061/dryad.wdbrv15mq",
+      "DOI": "10.5061/dryad.wdbrv15mq",
       "URL": "https://zenodo.org/records/4283021",
       "Version": "Zenodo record 4283021 (published 2020-11-20)"
     }

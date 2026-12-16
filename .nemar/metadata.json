@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Human Responses to Visually Evoked Threat: intracranial EEG during virtual-reality heights, no-heights and shark stimuli (3 patients)",
-  "description": "This dataset contains intracranial EEG recordings from three patients with treatment-resistant epilepsy who experienced immersive virtual-reality stimuli: a virtual-heights scenario, a no-heights baseline, and a 360° great white shark movie. Recordings were made at UCSF with depth electrodes, grids and strips, alongside skin conductance and visual-scanning measures. The data support investigation of threat processing in regions such as the insula and orbitofrontal cortex.",
-  "methods_description": "iEEG was recorded with a Tucker-Davis Technologies PZ2 or PZ5 amplifier and RZ2 acquisition system at 3051.76 Hz. Stimuli were Unity-programmed VR scenes shown in an HTC Vive headset. Raw TDT MATLAB exports were converted to BrainVision float32 format without filtering, resampling or re-referencing. Electrodes were localized by co-registering pre-operative MRI with post-operative CT.",
+  "description": "Intracranial EEG recordings from three patients with treatment-resistant epilepsy who viewed immersive virtual-reality stimuli: a virtual-heights scenario, a no-heights baseline in a virtual hospital room, and a 360° great white shark movie. Skin conductance and visual scanning were recorded alongside the iEEG, with electrodes in regions such as the insula and orbitofrontal cortex. The data are the raw iEEG portion of the release accompanying a study of human responses to visually evoked threat.",
+  "methods_description": "iEEG was recorded at UCSF with a Tucker-Davis Technologies PZ2/PZ5 amplifier and RZ2 acquisition system at 3051.7578 Hz. Stimuli were Unity-programmed VR scenes shown in an HTC Vive headset, with simultaneous skin conductance. Electrodes were localised by co-registering a pre-operative T1 MRI with a post-operative CT. The raw TDT exports were converted to BrainVision float32 with no filtering, resampling or re-referencing.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -65,7 +65,9 @@
       "term": "threat"
     },
     {
-      "term": "anxiety"
+      "term": "Anxiety",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001007"
     },
     {
       "term": "insula"
@@ -79,9 +81,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     },
     {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
+      "term": "skin conductance"
     }
   ],
   "related_identifiers": [
@@ -151,6 +151,7 @@
     ".fig",
     ".gz",
     ".hdr",
+    ".html",
     ".img",
     ".jpg",
     ".json",
@@ -166,5 +167,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "3473f5963e60ae28c9ff712e877dcdb598994ee634722f8584030b7da269ff6f"
+  "source_hash": "10a6c217ef3c784a4dae72d3609d022d3f1385e2c7d3025e9402e395d98a77b4"
 }
